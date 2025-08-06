@@ -1,0 +1,20 @@
+I create soap web service project named "Assignment".
+this prject includes the required web service methods that created using
+@webMethod methods
+a methods that included in this project are
+-CourseCode with one parameter
+-frstNameAndLasName with two parameter
+-getInfoById with one parameter
+-searchPrerequest with one parameter
+-searchByGender with one parameter
+
+when we enter value for this parameter it will return SOAP request and SOAP response.
+
+next, I crate a client project that consume the web service using WSDL of it,
+called AssignmentClient. to implement some of this I used Selvet. when we enter I value on this site it return 
+all information of the student or couse.
+
+here I have create database name SOAP on WAMP server and intergeted in the project.
+the database have two table for student information and course informations.
+
+this is some description of project thanks!
